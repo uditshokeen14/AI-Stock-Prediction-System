@@ -1,0 +1,1 @@
+example_run.bat --ticket RELIANCE --interval 1d --period 2y

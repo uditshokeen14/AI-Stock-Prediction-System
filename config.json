@@ -1,0 +1,15 @@
+{
+  "defaults": {
+    "period": "2y",
+    "interval": "1d",
+    "future_days": 30,
+    "window": 30,
+    "epochs": 30,
+    "forecast_steps": 20
+  },
+  "paths": {
+    "data_dir": "data",
+    "models_dir": "models",
+    "results_dir": "results"
+  }
+}
